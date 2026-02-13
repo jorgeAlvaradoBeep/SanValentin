@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:monsterspost.com)",
+      "WebFetch(domain:medium.com)",
+      "Bash(cmd.exe /c \"mklink /D C:\\\\xampp\\\\htdocs\\\\sanvalentin C:\\\\Users\\\\jorge\\\\source\\\\repos\\\\SanValentin\")"
+    ]
+  }
+}
